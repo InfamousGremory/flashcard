@@ -1,0 +1,25 @@
+# Flashcard file — format: question line, then answer line, blank line between cards
+
+What is the capital of France?
+Paris
+
+What is 2 + 2?
+4
+
+What language is Java?
+Object-oriented programming language
+
+What does OOP stand for?
+Object-Oriented Programming
+
+What is the default value of an int in Java?
+0
+
+What keyword is used to define a class in Java?
+class
+
+What keyword is used to inherit from a class in Java?
+extends
+
+What is a Maven build tool used for?
+Dependency management and build automation
